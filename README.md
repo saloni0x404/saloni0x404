@@ -4,40 +4,53 @@
  
 <h1 align="center">Saloni Ghodechor</h1>
  
-<p align="center"><b>SOC Operations&nbsp; • &nbsp;Threat Detection&nbsp; • &nbsp;Digital Forensics</b></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=SOC+Operations+%7C+Threat+Detection;Log+Analysis+%7C+Digital+Forensics;Computer+Engineering+Student" alt="SOC Operations, Threat Detection, Log Analysis, Digital Forensics, Computer Engineering Student">
+</p>
  
-<p align="center">Third-year Computer Engineering student building hands-on defensive security projects.</p>
+```console
+saloni@soc:~$ whoami
+Third-year Computer Engineering student, defensive security
+ 
+saloni@soc:~$ cat focus.txt
+[+] Security monitoring and alert investigation
+[+] DNS, log and packet analysis
+[+] Digital forensics
+ 
+saloni@soc:~$ ./status.sh
+[*] Open to cybersecurity internships and collaboration
+```
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/saloni-g-13323b37b"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"></a>
-  <a href="https://github.com/saloni0x404?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="Repositories"></a>
-  <a href="https://x.com/saloni404kg"><img src="https://img.shields.io/badge/Follow-0d1117?style=for-the-badge&logo=x&logoColor=58a6ff" alt="X"></a>
+  <a href="https://www.linkedin.com/in/saloni-g-13323b37b"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950" alt="LinkedIn"></a>
+  <a href="https://github.com/saloni0x404?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&logo=github&logoColor=3fb950" alt="Repositories"></a>
+  <a href="https://x.com/saloni404kg"><img src="https://img.shields.io/badge/Follow-0d1117?style=for-the-badge&logo=x&logoColor=3fb950" alt="X"></a>
 </p>
  
 <p align="center"><i>Open to cybersecurity internships and open-source collaboration</i></p>
  
 ---
  
-<h2 align="center">Toolkit</h2>
+<h2 align="center">&gt;_ Arsenal</h2>
  
 <p align="center">
-  <img src="https://img.shields.io/badge/Splunk-161b22?style=flat-square&logo=splunk&logoColor=58a6ff" alt="Splunk">
-  <img src="https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=58a6ff" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Splunk-161b22?style=flat-square&logo=splunk&logoColor=3fb950" alt="Splunk">
+  <img src="https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=3fb950" alt="Wireshark">
   <img src="https://img.shields.io/badge/Zeek-161b22?style=flat-square" alt="Zeek">
-  <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=58a6ff" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=58a6ff" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=3fb950" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=3fb950" alt="Git">
   <br>
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff" alt="Python">
-  <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=58a6ff" alt="Java">
-  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=58a6ff" alt="C and C++">
-  <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=58a6ff" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=58a6ff" alt="Node.js">
-  <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=58a6ff" alt="SQLite">
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3fb950" alt="Python">
+  <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=3fb950" alt="Java">
+  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=3fb950" alt="C and C++">
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=3fb950" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=3fb950" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=3fb950" alt="SQLite">
 </p>
  
 ---
  
-<h2 align="center">Featured Projects</h2>
+<h2 align="center">&gt;_ Investigations &amp; Builds</h2>
  
 <table>
   <tr>
@@ -83,7 +96,7 @@
  
 ---
  
-<h2 align="center">Currently Exploring</h2>
+<h2 align="center">&gt;_ Now Learning</h2>
  
 <p align="center">SIEM workflows · Event correlation · Alert triage · Digital forensics · API security</p>
  
