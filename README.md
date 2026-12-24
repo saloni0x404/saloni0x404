@@ -10,26 +10,25 @@
 
 ## About
 
-Third-year Computer Engineering student focused on defensive security, SOC operations and digital forensics. I investigate logs and network traffic, build practical projects and document what I learn.
+I am a third-year Computer Engineering student interested in security operations, network security and digital forensics. My projects involve analyzing logs and network traffic and documenting my findings. I am seeking a cybersecurity internship where I can apply and develop these skills.
 
-## Security Focus
+## Areas of Interest
 
-| Domain | Focus Areas |
+| Area | Focus |
 |:---|:---|
-| **SOC Operations** | Security monitoring, alert analysis, incident response fundamentals |
-| **Digital Forensics** | Digital evidence analysis and forensic investigation |
+| **Security Operations** | Security monitoring, alert analysis, incident response fundamentals |
+| **Digital Forensics** | Digital evidence analysis and investigation |
 | **Network Security** | DNS analysis, traffic investigation, network monitoring |
 | **API Security** | Authentication, authorization, security assessment |
 | **Linux Security** | System logs, command-line tools, system administration |
 
-## Technologies
+## Technical Skills
 
 | Category | Technologies |
 |:---|:---|
-| **Security** | Splunk, SPL, Zeek, Wireshark, Wazuh (documentation) |
+| **Security Tools** | Splunk (SPL), Zeek, Wireshark |
 | **Languages** | Java, Python, C, C++, JavaScript |
-| **Web** | Node.js, Express, EJS |
-| **Database** | SQLite |
+| **Web and Database** | Node.js, Express, EJS, SQLite |
 | **Platforms** | Linux, Windows |
 | **Version Control** | Git, GitHub |
 
@@ -37,30 +36,29 @@ Third-year Computer Engineering student focused on defensive security, SOC opera
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| [SOC Monitoring Dashboard](https://github.com/saloni0x404/soc-monitoring-dashboard) | Alerts, incidents, logs and threat activity in one view | JavaScript, Node.js, Express, EJS, SQLite |
-| [DNS Log Analysis](https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation) | DNS baselines and reconnaissance investigation | Splunk, SPL, Zeek |
-| [PCAP Investigation](https://github.com/saloni0x404/wireshark-pcap-investigation) | Eight captures: DNS, TLS SNI, TCP faults, Nmap detection | Wireshark |
-| [Wazuh Documentation](https://github.com/saloni0x404/wazuh-documentation) | Security monitoring and threat detection documentation | Wazuh |
-| [Accessible Email System](https://github.com/saloni0x404/email-for-visually-impaired) | Voice-controlled email for visually impaired users | Python |
-| [FinGenius](https://github.com/saloni0x404/personal-finance-manager) | Personal finance management | See repository |
-| API Security Scanner | API security configuration analysis | Python |
-| Book Recommendation System | Rule-based book recommendations | Java |
+| [SOC Monitoring Dashboard](https://github.com/saloni0x404/soc-monitoring-dashboard) | Web application displaying security alerts, incidents, logs and threat activity | JavaScript, Node.js, Express, EJS, SQLite |
+| [DNS Log Analysis](https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation) | Established DNS activity baselines and investigated potential reconnaissance | Splunk, SPL, Zeek |
+| [Wireshark PCAP Investigation](https://github.com/saloni0x404/wireshark-pcap-investigation) | Analyzed eight captures covering DNS, TLS SNI, TCP issues and Nmap detection | Wireshark |
+| [Wazuh Documentation](https://github.com/saloni0x404/wazuh-documentation) | Documentation related to the Wazuh security monitoring platform | Wazuh |
+| [Email System for Visually Impaired Users](https://github.com/saloni0x404/email-for-visually-impaired) | Voice-controlled application for composing, reading and managing email | Python |
+| [FinGenius](https://github.com/saloni0x404/personal-finance-manager) | Application for managing and organizing personal finances | See repository |
+| API Security Scanner | Analyzes API security configuration | Python |
+| Book Recommendation System | Rule-based book recommendation application | Java |
 
-## Currently Exploring
+## Currently Learning
 
 - SOC workflows and SIEM fundamentals
 - Security event correlation and alert investigation
 - Digital forensics and incident investigation
-- Linux security and system log analysis
+- Linux system log analysis
 - Network monitoring and threat detection
-- Open-source cybersecurity contributions
 
-## Connect
+## Contact
 
-I'm interested in cybersecurity internships, collaborative projects, technical learning and beginner-friendly open-source contributions.
+I welcome internship opportunities, project collaboration and beginner-friendly open-source work. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/saloni-g-13323b37b).
 
 ---
 
 <p align="center">
-  <sub>Learn continuously. Investigate carefully. Build securely.<br>Security testing is done only in authorized labs or with permission.</sub>
+  <sub>Security testing is performed only in authorized lab environments or with permission.</sub>
 </p>
