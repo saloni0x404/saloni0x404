@@ -10,35 +10,54 @@
 
 ## About
 
-I'm a third-year Computer Engineering student working toward a career in defensive security. I investigate logs and network traffic, build practical projects and document what I learn. I'm open to cybersecurity internships and open-source collaboration.
+Third-year Computer Engineering student focused on defensive security, SOC operations and digital forensics. I investigate logs and network traffic, build practical projects and document what I learn.
 
-## Skills
+## Security Focus
 
-| | |
+| Domain | Focus Areas |
 |:---|:---|
+| **SOC Operations** | Security monitoring, alert analysis, incident response fundamentals |
+| **Digital Forensics** | Digital evidence analysis and forensic investigation |
 | **Network Security** | DNS analysis, traffic investigation, network monitoring |
-| **SOC** | Security monitoring, alert analysis, incident response fundamentals |
-| **Blue Team** | Digital forensics, Linux logs, system administration |
 | **API Security** | Authentication, authorization, security assessment |
-| **Tools** | Splunk, Zeek, Wireshark, Linux, Windows, Git, GitHub |
-| **Code** | Java, Python, C, C++, JavaScript, Node.js, SQLite |
+| **Linux Security** | System logs, command-line tools, system administration |
+
+## Technologies
+
+| Category | Technologies |
+|:---|:---|
+| **Security** | Splunk, SPL, Zeek, Wireshark, Wazuh (documentation) |
+| **Languages** | Java, Python, C, C++, JavaScript |
+| **Web** | Node.js, Express, EJS |
+| **Database** | SQLite |
+| **Platforms** | Linux, Windows |
+| **Version Control** | Git, GitHub |
 
 ## Projects
 
-| Project | What it does |
-|:---|:---|
-| [DNS Threat Hunting](https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation) | Baselines Zeek DNS activity in Splunk and investigates potential reconnaissance |
-| [PCAP Investigation](https://github.com/saloni0x404/wireshark-pcap-investigation) | Eight captures: DNS, TLS SNI, TCP faults and Nmap scan detection |
-| [SOC Monitoring Dashboard](https://github.com/saloni0x404/soc-monitoring-dashboard) | Central view of alerts, incidents, logs and threat activity |
-| [Wazuh Documentation](https://github.com/saloni0x404/wazuh-documentation) | Documentation on security monitoring and threat detection |
-| [Accessible Email System](https://github.com/saloni0x404/email-for-visually-impaired) | Voice-controlled email for visually impaired users, built in Python |
-| [FinGenius](https://github.com/saloni0x404/personal-finance-manager) | Personal finance management |
+| Project | Description | Technologies |
+|:---|:---|:---|
+| [SOC Monitoring Dashboard](https://github.com/saloni0x404/soc-monitoring-dashboard) | Alerts, incidents, logs and threat activity in one view | JavaScript, Node.js, Express, EJS, SQLite |
+| [DNS Log Analysis](https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation) | DNS baselines and reconnaissance investigation | Splunk, SPL, Zeek |
+| [PCAP Investigation](https://github.com/saloni0x404/wireshark-pcap-investigation) | Eight captures: DNS, TLS SNI, TCP faults, Nmap detection | Wireshark |
+| [Wazuh Documentation](https://github.com/saloni0x404/wazuh-documentation) | Security monitoring and threat detection documentation | Wazuh |
+| [Accessible Email System](https://github.com/saloni0x404/email-for-visually-impaired) | Voice-controlled email for visually impaired users | Python |
+| [FinGenius](https://github.com/saloni0x404/personal-finance-manager) | Personal finance management | See repository |
+| API Security Scanner | API security configuration analysis | Python |
+| Book Recommendation System | Rule-based book recommendations | Java |
 
-**Also built:** a Python API Security Scanner for configuration analysis and a rule-based Book Recommendation System in Java.
+## Currently Exploring
 
-## Currently exploring
+- SOC workflows and SIEM fundamentals
+- Security event correlation and alert investigation
+- Digital forensics and incident investigation
+- Linux security and system log analysis
+- Network monitoring and threat detection
+- Open-source cybersecurity contributions
 
-SIEM workflows, event correlation, alert investigation, incident forensics, Linux log analysis, network threat detection and open-source security contributions.
+## Connect
+
+I'm interested in cybersecurity internships, collaborative projects, technical learning and beginner-friendly open-source contributions.
 
 ---
 
