@@ -1,212 +1,126 @@
-&#x20;\<!-- README.md -->
 
-\<p align="center">
-&#x20; \<img src="./assets/banner.svg" width="100%" alt="Cybersecurity portfolio banner"/>
-\</p>
 
-\<h3 align="center">
-&#x20; \<code>DETECT // ANALYZE // INVESTIGATE // RESPOND\</code>
-\</h3>
+\<!-- Profile README for github.com/saloni0x404 -->
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Cybersecurity+%7C+Blue+Team+%7C+SOC;Exploring+Threat+Detection+%26+Digital+Forensics;Building+%2C+Breaking+%26+Learning](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Computer+Engineering+Student;Cybersecurity+%7C+Blue+Team+%7C+SOC;Exploring+Threat+Detection+%26+Digital+Forensics;Building+%2C+Breaking+%26+Learning)" alt="Typing introduction"/>
-\</p>
+\<h1 align="center">Saloni Ghodechor\</h1>
+
+\<h3 align="center">Computer Engineering Student | Cybersecurity Enthusiast\</h3>
 
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/saloni-g-13323b37b](https://www.linkedin.com/in/saloni-g-13323b37b)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
 &#x20; \</a>
-&#x20; \<a href="[https://github.com/saloni0x404?tab=repositories](https://github.com/saloni0x404?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-Repositories-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Repositories-161B22?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<a href="[https://github.com/saloni0x404](https://github.com/saloni0x404)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub">
 &#x20; \</a>
 &#x20; \<a href="[https://x.com/saloni404kg](https://x.com/saloni404kg)">
-&#x20;   \<img src="[https://img.shields.io/badge/X-Follow-161B22?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-161B22?style=for-the-badge\&logo=x\&logoColor=white)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-000000?style=flat-square\&logo=x\&logoColor=white)" alt="X">
 &#x20; \</a>
 \</p>
 
 ---
 
-## `01` // WHOAMI
+## About Me
 
-```bash
-$ whoami
+I am a Computer Engineering student interested in cybersecurity, particularly **Blue Team operations, Security Operations (SOC), network security, and digital forensics**.
 
-Saloni Ghodechor
-Computer Engineering Student
-Cybersecurity Enthusiast | Blue Team
+I enjoy understanding how systems work, exploring security tools, and building practical projects that strengthen my technical knowledge.
 
-$ cat mission.txt
+- Exploring security monitoring and threat detection.
+- Learning network traffic analysis and incident investigation.
+- Building projects with Python and web technologies.
+- Practising problem-solving and strengthening computer science fundamentals.
+- Interested in contributing to open-source projects and learning from the developer community.
 
-Learning how systems behave,
-understanding how threats operate,
-and building skills to detect,
-investigate and respond to security incidents.
-```
+## Areas of Interest
 
-> Interested in SOC operations, network security, threat detection and digital forensics. Currently exploring practical security workflows through hands-on projects and documentation.
+| Domain            | Focus                                                  |
+| ----------------- | ------------------------------------------------------ |
+| Blue Team & SOC   | Security monitoring, alert analysis, incident response |
+| Network Security  | DNS, TCP/IP, packet analysis                           |
+| Digital Forensics | Evidence handling and investigation fundamentals       |
+| Threat Detection  | Suspicious activity and behavioural analysis           |
+| Development       | Python, backend development and databases              |
 
-## `02` // SECURITY OPERATIONS
+## Technical Skills
 
-\<table>
-\<tr>
-\<td width="33%" valign="top">
-
-\<h3>01. MONITOR\</h3>
-
-- Security event monitoring
-- SIEM fundamentals
-- SOC workflows
-- Alert analysis
-
-\</td>
-\<td width="33%" valign="top">
-
-\<h3>02. ANALYZE\</h3>
-
-- DNS investigation
-- Network traffic analysis
-- Linux log analysis
-- Packet inspection
-
-\</td>
-\<td width="33%" valign="top">
-
-\<h3>03. INVESTIGATE\</h3>
-
-- Incident investigation
-- Digital evidence
-- Threat detection
-- API security
-
-\</td>
-\</tr>
-\</table>
-
-## `03` // TECH STACK
-
-**SECURITY & NETWORKING**
+**Programming Languages**
 
 \<p>
-\<img src="[https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-000000?style=flat-square\&logo=splunk\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Zeek-00AEEF?style=flat-square&logoColor=white](https://img.shields.io/badge/Zeek-00AEEF?style=flat-square\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SPL-161B22?style=flat-square](https://img.shields.io/badge/SPL-161B22?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/DNS-161B22?style=flat-square](https://img.shields.io/badge/DNS-161B22?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/TCP%2FIP-161B22?style=flat-square](https://img.shields.io/badge/TCP%2FIP-161B22?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python">
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Java">
+&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)" alt="C">
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" alt="C++">
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript">
 \</p>
 
-**PROGRAMMING & DEVELOPMENT**
+**Cybersecurity & Networking**
 
 \<p>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)" alt="Wireshark">
+&#x20; \<img src="[https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-000000?style=flat-square\&logo=splunk\&logoColor=white)" alt="Splunk">
+&#x20; \<img src="[https://img.shields.io/badge/Zeek-00AEEF?style=flat-square&logoColor=white](https://img.shields.io/badge/Zeek-00AEEF?style=flat-square\&logoColor=white)" alt="Zeek">
+&#x20; \<img src="[https://img.shields.io/badge/DNS-34495E?style=flat-square](https://img.shields.io/badge/DNS-34495E?style=flat-square)" alt="DNS">
+&#x20; \<img src="[https://img.shields.io/badge/TCP%2FIP-34495E?style=flat-square](https://img.shields.io/badge/TCP%2FIP-34495E?style=flat-square)" alt="TCP/IP">
 \</p>
 
-**PLATFORMS & TOOLS**
+**Development & Tools**
 
 \<p>
-\<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D6?style=flat-square\&logo=windows\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" alt="Node.js">
+&#x20; \<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)" alt="Express">
+&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)" alt="SQLite">
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux">
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub">
 \</p>
 
-## `04` // FEATURED PROJECTS
+## Selected Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### [DNS Log Analysis & Splunk SOC Investigation](https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation)
 
-\<h3>DNS THREAT HUNTING\</h3>
+Exploring DNS log analysis and security investigation workflows using Splunk. Focused on identifying patterns in network activity and developing investigation skills.
 
-Investigating DNS activity, establishing baselines and analyzing potentially suspicious patterns.
+**Technologies:** Splunk · DNS · SPL
 
-`Splunk` `Zeek` `SPL`
+### [Wireshark PCAP Investigation](https://github.com/saloni0x404/wireshark-pcap-investigation)
 
-\<a href="[https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation](https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation)">↗ VIEW PROJECT\</a>
+A practical exploration of packet capture analysis and network traffic investigation using Wireshark.
 
-\</td>
-\<td width="50%" valign="top">
+**Technologies:** Wireshark · PCAP · Network Analysis
 
-\<h3>PCAP INVESTIGATION\</h3>
+### [SOC Monitoring Dashboard](https://github.com/saloni0x404/soc-monitoring-dashboard)
 
-Network traffic investigations covering DNS, TLS SNI, TCP behavior and Nmap detection.
+A web-based dashboard project focused on presenting security events, alerts, and monitoring information.
 
-`Wireshark` `PCAP`
+**Technologies:** Node.js · Express · EJS · SQLite
 
-\<a href="[https://github.com/saloni0x404/wireshark-pcap-investigation](https://github.com/saloni0x404/wireshark-pcap-investigation)">↗ VIEW PROJECT\</a>
+### [Email System for Visually Impaired Users](https://github.com/saloni0x404/email-for-visually-impaired)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+An accessibility-focused project exploring voice-based interaction for email-related tasks.
 
-\<h3>SOC MONITORING DASHBOARD\</h3>
+**Technologies:** Python · Voice Interaction
 
-A centralized dashboard for security alerts, incidents, logs and threat activity.
+## Currently Learning
 
-`Node.js` `Express` `EJS` `SQLite`
+- SIEM fundamentals and security event analysis
+- Threat detection and incident investigation
+- Network security and digital forensics
+- Linux security and system administration
+- Data Structures and Algorithms
 
-\<a href="[https://github.com/saloni0x404/soc-monitoring-dashboard](https://github.com/saloni0x404/soc-monitoring-dashboard)">↗ VIEW PROJECT\</a>
+## GitHub Statistics
 
-\</td>
-\<td width="50%" valign="top">
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=saloni0x404&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=saloni0x404\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub statistics">   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=saloni0x404&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=saloni0x404\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most used languages"> \</p>
 
-\<h3>ACCESSIBLE EMAIL SYSTEM\</h3>
-
-Voice-controlled email system designed to improve accessibility for visually impaired users.
-
-`Python` `Voice Commands`
-
-\<a href="[https://github.com/saloni0x404/email-for-visually-impaired](https://github.com/saloni0x404/email-for-visually-impaired)">↗ VIEW PROJECT\</a>
-
-\</td>
-\</tr>
-\</table>
-
-\<details>
-\<summary>\<b>MORE PROJECTS // EXPLORE\</b>\</summary>
-
-- [Wazuh Documentation](https://github.com/saloni0x404/wazuh-documentation) — Security monitoring documentation.
-- [FinGenius](https://github.com/saloni0x404/personal-finance-manager) — Personal finance management.
-- API Security Scanner — API security configuration analysis in Python.
-- Book Recommendation System — Rule-based recommendation system in Java.
-
-\</details>
-
-## `05` // CURRENTLY LEARNING
-
-\<p>
-\<img src="[https://img.shields.io/badge/SIEM_Fundamentals-0D1117?style=for-the-badge&logo=splunk&logoColor=38BDF8](https://img.shields.io/badge/SIEM_Fundamentals-0D1117?style=for-the-badge\&logo=splunk\&logoColor=38BDF8)"/>
-\<img src="[https://img.shields.io/badge/Event_Correlation-0D1117?style=for-the-badge](https://img.shields.io/badge/Event_Correlation-0D1117?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Incident_Investigation-0D1117?style=for-the-badge](https://img.shields.io/badge/Incident_Investigation-0D1117?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Threat_Detection-0D1117?style=for-the-badge](https://img.shields.io/badge/Threat_Detection-0D1117?style=for-the-badge)"/>
-\</p>
-
-## `06` // GITHUB ACTIVITY
-
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=saloni0x404&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=8B949E](https://github-readme-stats.vercel.app/api?username=saloni0x404\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8\&text_color=8B949E)" alt="GitHub statistics"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=saloni0x404&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=8B949E](https://github-readme-stats.vercel.app/api/top-langs/?username=saloni0x404\&layout=compact\&theme=transparent\&hide_border=true\&title_color=38BDF8\&text_color=8B949E)" alt="Most used languages"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=saloni0x404&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=saloni0x404\&bg_color=0d1117\&color=38bdf8\&line=38bdf8\&point=ffffff\&area=true\&hide_border=true)" alt="GitHub contribution activity"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=saloni0x404&label=PROFILE+VIEWS&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=saloni0x404\&label=PROFILE+VIEWS\&color=0e75b6\&style=flat-square)" alt="Profile views"/>
-\</p>
+\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=saloni0x404&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=saloni0x404\&theme=github-compact\&hide_border=true)" alt="GitHub contribution activity"> \</p>
 
 ---
 
-\<p align="center">   \<code>ACCESS GRANTED // KEEP LEARNING. KEEP INVESTIGATING.\</code> \</p>
+\<p align="center">
+&#x20; \<b>Learn continuously. Build thoughtfully. Investigate carefully.\</b>
+\</p>
 
-\<p align="center">   \<sub>Security testing is performed only in authorized lab environments or with permission.\</sub> \</p>
-
+\<p align="center">
+&#x20; \<sub>All security-related practice is conducted in authorized lab environments or with permission.\</sub>
+\</p>
