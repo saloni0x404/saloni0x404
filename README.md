@@ -1,10 +1,10 @@
 
-<!-- ======================================================
-     SALONI GHODECHOR | GITHUB PROFILE
-     ====================================================== -->
+<!-- =====================================================
+     SALONI GHODECHOR | CYBERSECURITY PORTFOLIO
+     ===================================================== -->
 
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Saloni Ghodechor Cybersecurity Banner">
+  <img src="./assets/banner.svg" width="100%" alt="Saloni Ghodechor - Cybersecurity Portfolio">
 </p>
 
 <h3 align="center">
@@ -17,224 +17,151 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saloni-g-13323b37b">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/saloni0x404?tab=repositories">
-    <img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://x.com/saloni404kg">
-    <img src="https://img.shields.io/badge/X-FOLLOW-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
   </a>
 </p>
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+## 01 / ABOUT ME
 
-<h2>ABOUT ME</h2>
+Hi, I'm **Saloni Ghodechor**, a Computer Engineering student interested in cybersecurity, especially Blue Team operations, Security Operations (SOC), network security and digital forensics.
 
-I'm **Saloni Ghodechor**, a Computer Engineering student interested in cybersecurity, particularly Blue Team operations, SOC, network security and digital forensics.
-
-I enjoy exploring how systems work, understanding security threats and building practical projects.
+I enjoy understanding how systems work, exploring security tools and building practical projects to strengthen my technical knowledge.
 
 - Exploring security monitoring and threat detection.
 - Learning network traffic and log analysis.
-- Building projects using Python and web technologies.
+- Building projects with Python and web technologies.
 - Practising problem-solving and open-source collaboration.
 
-</td>
-<td width="40%" valign="top">
+## 02 / AREAS OF INTEREST
 
-<h2>FOCUS AREAS</h2>
+**BLUE TEAM & SOC**
 
-**01 / BLUE TEAM**
+Security monitoring, alert analysis and SOC workflows.
 
-Security monitoring · SOC fundamentals
+**NETWORK SECURITY**
 
-**02 / NETWORK SECURITY**
+DNS investigation, TCP/IP fundamentals and packet analysis.
 
-DNS · TCP/IP · Packet analysis
+**DIGITAL FORENSICS**
 
-**03 / DIGITAL FORENSICS**
+Evidence handling, network investigation and analysis.
 
-Evidence · Investigation
+**THREAT DETECTION**
 
-**04 / DEVELOPMENT**
+Understanding suspicious activity and detection fundamentals.
 
-Python · Backend · Databases
+**SOFTWARE DEVELOPMENT**
 
-</td>
-</tr>
-</table>
+Python, backend development and database fundamentals.
 
-<br>
+## 03 / TECHNOLOGY STACK
 
-<h2 align="center">TECHNOLOGY STACK</h2>
-<p align="center">Tools and technologies used or explored through projects and practice.</p>
+**PROGRAMMING LANGUAGES**
 
-<h4 align="center">PROGRAMMING</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" alt="Programming languages">
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" alt="Python, Java, C, C++ and JavaScript">
 </p>
 
-<h4 align="center">CYBERSECURITY & NETWORKING</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk">
-  <img src="https://img.shields.io/badge/Zeek-00AEEF?style=for-the-badge&logoColor=white" alt="Zeek">
-  <img src="https://img.shields.io/badge/DNS-263238?style=for-the-badge" alt="DNS">
-  <img src="https://img.shields.io/badge/TCP%2FIP-263238?style=for-the-badge" alt="TCP IP">
+**CYBERSECURITY & NETWORKING**
+
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk">
+  <img src="https://img.shields.io/badge/Zeek-00AEEF?style=flat-square&logoColor=white" alt="Zeek">
+  <img src="https://img.shields.io/badge/DNS-263238?style=flat-square" alt="DNS">
+  <img src="https://img.shields.io/badge/TCP%2FIP-263238?style=flat-square" alt="TCP/IP">
 </p>
 
-<h4 align="center">DEVELOPMENT & TOOLS</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite,linux,git,github,vscode" alt="Development tools">
+**DEVELOPMENT & TOOLS**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite,linux,git,github,vscode" alt="Node.js, Express, SQLite, Linux, Git, GitHub and VS Code">
 </p>
 
-<br>
+## 04 / FEATURED PROJECTS
 
-<h2 align="center">FEATURED PROJECTS</h2>
-<p align="center">Selected projects demonstrating practical learning and development.</p>
+### 01. DNS LOG ANALYSIS & SPLUNK SOC INVESTIGATION
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A hands-on SOC investigation project involving analysis of 427,935 DNS events using Splunk and Zeek. Includes baseline analysis, investigation findings, SPL searches and supporting evidence.
 
-<h3 align="center">DNS THREAT HUNTING</h3>
+**Technologies:** `Splunk` `Zeek` `DNS` `SPL`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SOC-INVESTIGATION-38BDF8?style=flat-square" alt="SOC investigation">
-</p>
+<a href="https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-38BDF8?style=for-the-badge&logo=github&logoColor=black" alt="View DNS investigation repository">
+</a>
 
-<p align="center">
-DNS log analysis and security investigation workflows using Splunk.
-</p>
+---
 
-<p align="center">
-<code>Splunk</code> <code>DNS</code> <code>SPL</code>
-</p>
+### 02. WIRESHARK PCAP INVESTIGATION
 
-<p align="center">
-<a href="https://github.com/saloni0x404/dns-log-analysis-splunk-soc-investigation">VIEW PROJECT ↗</a>
-</p>
+A network traffic analysis project covering eight PCAP captures, including DNS, TLS SNI, TCP behaviour and Nmap scan detection, supported by packet-level evidence.
 
-</td>
-<td width="50%" valign="top">
+**Technologies:** `Wireshark` `PCAP` `TCP/IP` `Network Analysis`
 
-<h3 align="center">PCAP INVESTIGATION</h3>
+<a href="https://github.com/saloni0x404/wireshark-pcap-investigation">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-38BDF8?style=for-the-badge&logo=github&logoColor=black" alt="View Wireshark investigation repository">
+</a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NETWORK-ANALYSIS-38BDF8?style=flat-square" alt="Network analysis">
-</p>
+---
 
-<p align="center">
-Packet capture analysis and network traffic investigation using Wireshark.
-</p>
+### 03. SOC MONITORING DASHBOARD
 
-<p align="center">
-<code>Wireshark</code> <code>PCAP</code> <code>Networking</code>
-</p>
+A cybersecurity web application designed to provide a centralized view of security alerts, incidents, logs and threat activity.
 
-<p align="center">
-<a href="https://github.com/saloni0x404/wireshark-pcap-investigation">VIEW PROJECT ↗</a>
-</p>
+**Technologies:** `Node.js` `Express` `EJS` `SQLite`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/saloni0x404/soc-monitoring-dashboard">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-38BDF8?style=for-the-badge&logo=github&logoColor=black" alt="View SOC dashboard repository">
+</a>
 
-<h3 align="center">SOC MONITORING DASHBOARD</h3>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/WEB-DEVELOPMENT-38BDF8?style=flat-square" alt="Web development">
-</p>
+### 04. ACCESSIBLE EMAIL SYSTEM
 
-<p align="center">
-A web dashboard for presenting security events, alerts and monitoring information.
-</p>
+A Python-based assistive email system designed to support hands-free email composition, reading and management using voice commands and automation.
 
-<p align="center">
-<code>Node.js</code> <code>Express</code> <code>SQLite</code>
-</p>
+**Technologies:** `Python` `Voice Commands` `Automation`
 
-<p align="center">
-<a href="https://github.com/saloni0x404/soc-monitoring-dashboard">VIEW PROJECT ↗</a>
-</p>
+<a href="https://github.com/saloni0x404/email-for-visually-impaired">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-38BDF8?style=for-the-badge&logo=github&logoColor=black" alt="View accessible email repository">
+</a>
 
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">ACCESSIBLE EMAIL SYSTEM</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ACCESSIBILITY-PROJECT-38BDF8?style=flat-square" alt="Accessibility project">
-</p>
-
-<p align="center">
-An accessibility-focused project exploring voice-based email interaction.
-</p>
-
-<p align="center">
-<code>Python</code> <code>Voice Interaction</code>
-</p>
-
-<p align="center">
-<a href="https://github.com/saloni0x404/email-for-visually-impaired">VIEW PROJECT ↗</a>
-</p>
-
-</td>
-</tr>
-</table>
+---
 
 <p align="center">
   <a href="https://github.com/saloni0x404?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects">
   </a>
 </p>
 
-<br>
+## 05 / CURRENTLY LEARNING
 
-<h2 align="center">CURRENTLY LEARNING</h2>
+- SIEM fundamentals and security event analysis.
+- Threat detection and incident investigation.
+- Network security and digital forensics.
+- Linux security and system administration.
+- Data Structures and Algorithms.
 
-<table>
-<tr>
-<td align="center" width="25%">
-<strong>SIEM</strong>
-<br>
-<sub>Security monitoring</sub>
-</td>
-<td align="center" width="25%">
-<strong>THREAT DETECTION</strong>
-<br>
-<sub>Detection fundamentals</sub>
-</td>
-<td align="center" width="25%">
-<strong>FORENSICS</strong>
-<br>
-<sub>Investigation skills</sub>
-</td>
-<td align="center" width="25%">
-<strong>NETWORK SECURITY</strong>
-<br>
-<sub>Network fundamentals</sub>
-</td>
-</tr>
-</table>
-
-<br>
-
-<h2 align="center">GITHUB STATISTICS</h2>
+## 06 / GITHUB STATISTICS
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=saloni0x404&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saloni0x404&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=saloni0x404&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics">
 </p>
 
 <p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=saloni0x404&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saloni0x404&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used programming languages">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saloni0x404&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity">
 </p>
 
 <p align="center">
@@ -243,9 +170,9 @@ An accessibility-focused project exploring voice-based email interaction.
 
 ---
 
-<h3 align="center">
-  <code>KEEP LEARNING. KEEP BUILDING. KEEP INVESTIGATING.</code>
-</h3>
+<p align="center">
+  <strong>KEEP LEARNING. KEEP BUILDING. KEEP INVESTIGATING.</strong>
+</p>
 
 <p align="center">
   <sub>Security practice is conducted in authorized lab environments or with permission.</sub>
